@@ -142,4 +142,6 @@ Desenvolvo APIs, pipelines de integração e aplicações web com arquitetura em
   <a href="https://github.com/ndelecrodev"><img src="https://img.shields.io/badge/GitHub-ndelecrodev-2f6feb?style=for-the-badge&logo=github&labelColor=0d1117" alt="GitHub"/></a>
 </p>
 
+<p align="center"><sub>♠ ♥ ♦ ♣ &nbsp; Fora do código: Paciência, Críquete e Campo Minado &nbsp; ♣ ♦ ♥ ♠</sub></p>
+
 <img src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/main/assets/waves.svg" width="100%" alt=""/>
