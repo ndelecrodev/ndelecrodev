@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://ndelecrodev.github.io/curriculum_website/"><img src="https://img.shields.io/badge/Curr%C3%ADculo%20online-ver%20site-2f6feb?style=for-the-badge&labelColor=0d1117" alt="Currículo online"/></a>
   <a href="https://github.com/ndelecrodev?tab=followers"><img src="https://img.shields.io/github/followers/ndelecrodev?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&color=2f6feb&labelColor=0d1117" alt="Seguidores no GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ndelecrodev&label=Visitas&color=2f6feb&style=for-the-badge&labelColor=0d1117" alt="Visitas ao perfil"/>
+  <img src="https://komarev.com/ghpvc/?username=ndelecrodev&label=Visitas&color=2f6feb&style=for-the-badge&labelColor=0d1117" title="Mais uma corrida no placar" alt="Visitas ao perfil"/>
 </p>
 
 <img src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/main/assets/divider.svg" width="100%" height="6" alt=""/>
@@ -25,6 +25,7 @@ nicolas = {
     "foco":       ["FastAPI", "Django", "APIs REST", "Integrações"],
     "tambem":     ["Java", "Spring Boot", "PostgreSQL"],
     "entrega":    ["Testes automatizados", "CI/CD", "Documentação"],
+    "pausa":      ["Paciência", "Críquete", "Campo Minado"],
     "disponível": "Aberto a conversas e oportunidades em diferentes áreas",
 }
 ```
@@ -100,7 +101,7 @@ Desenvolvo APIs, pipelines de integração e aplicações web com arquitetura em
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/minesweeper-dark.svg"/>
-    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/minesweeper.svg" alt="Campo minado montado com as contribuições do último ano"/>
+    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/minesweeper.svg" title="Cada casa é um dia. As bandeiras marcam as minas. Tente não clicar." alt="Campo minado montado com as contribuições do último ano"/>
   </picture>
 </p>
 
@@ -142,6 +143,5 @@ Desenvolvo APIs, pipelines de integração e aplicações web com arquitetura em
   <a href="https://github.com/ndelecrodev"><img src="https://img.shields.io/badge/GitHub-ndelecrodev-2f6feb?style=for-the-badge&logo=github&labelColor=0d1117" alt="GitHub"/></a>
 </p>
 
-<p align="center"><sub>♠ ♥ ♦ ♣ &nbsp; Fora do código: Paciência, Críquete e Campo Minado &nbsp; ♣ ♦ ♥ ♠</sub></p>
-
+<!-- ♠ ♥ ♦ ♣ Se você chegou até aqui lendo o código-fonte, uma partida de Paciência fica por sua conta. -->
 <img src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/main/assets/waves.svg" width="100%" alt=""/>
