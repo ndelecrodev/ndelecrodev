@@ -2,7 +2,7 @@ name: Campo minado, atividade e números
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
