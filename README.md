@@ -1,3 +1,4 @@
+<!-- ↑ ↑ ↓ ↓ ← → ← → B A -->
 <!-- ═══════════════ CABEÇALHO ═══════════════ -->
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/main/assets/header.svg" alt="Nicolas Delecrode Zampieri, desenvolvedor de software em São Paulo"/>
@@ -8,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ndelecrodev.github.io/curriculum_website/"><img src="https://img.shields.io/badge/Curr%C3%ADculo%20online-ver%20site-2f6feb?style=for-the-badge&labelColor=0d1117" alt="Currículo online"/></a>
+  <a href="https://ndelecrodev.github.io/curriculum_website/"><img src="https://img.shields.io/badge/Curr%C3%ADculo%20online-ver%20site-2f6feb?style=for-the-badge&labelColor=0d1117" title="Próxima fase: o currículo" alt="Currículo online"/></a>
   <a href="https://github.com/ndelecrodev?tab=followers"><img src="https://img.shields.io/github/followers/ndelecrodev?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&color=2f6feb&labelColor=0d1117" alt="Seguidores no GitHub"/></a>
   <img src="https://komarev.com/ghpvc/?username=ndelecrodev&label=Visitas&color=2f6feb&style=for-the-badge&labelColor=0d1117" title="Mais uma corrida no placar" alt="Visitas ao perfil"/>
 </p>
@@ -68,18 +69,21 @@ Desenvolvo APIs, pipelines de integração e aplicações web com arquitetura em
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/stats-dark.svg"/>
-    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/stats.svg" alt="Números do GitHub e linguagens mais usadas"/>
+    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/stats.svg" title="A nota vai de S a C, como o ranking de um fliperama. B+ já passa de fase." alt="Números do GitHub e linguagens mais usadas"/>
   </picture>
 </p>
 
 <p align="center">
-  <img width="98%" src="https://streak-stats.demolab.com/?user=ndelecrodev&theme=tokyonight&hide_border=true&card_width=880" alt="Sequência de contribuições"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/streak-dark.svg"/>
+    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/streak.svg" title="Sequência de dias, como numa partida de Paciência: uma jogada por dia mantém o jogo vivo." alt="Sequência de contribuições"/>
+  </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/activity-dark.svg"/>
-    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/activity.svg" alt="Gráfico de atividade dos últimos 90 dias"/>
+    <img width="98%" src="https://raw.githubusercontent.com/ndelecrodev/ndelecrodev/output/activity.svg" title="Placar dos últimos 90 dias. O pico é o recorde da partida." alt="Gráfico de atividade dos últimos 90 dias"/>
   </picture>
 </p>
 

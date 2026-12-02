@@ -10,6 +10,7 @@ on:
       - scripts/minesweeper.py
       - scripts/activity.py
       - scripts/stats.py
+      - scripts/streak.py
       - .github/workflows/minesweeper.yml
 
 permissions:
@@ -22,13 +23,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Gerar campo minado e gráfico de atividade
+      - name: Gerar campo minado, atividade, números e sequência
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/minesweeper.py "${{ github.repository_owner }}" dist
           python3 scripts/activity.py "${{ github.repository_owner }}" dist
           python3 scripts/stats.py "${{ github.repository_owner }}" dist
+          python3 scripts/streak.py "${{ github.repository_owner }}" dist
 
       - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0

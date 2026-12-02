@@ -108,15 +108,20 @@ def build(grid, pal):
     face = (f'<circle cx="{cx}" cy="29" r="14" fill="{pal["face"]}" stroke="#7a5d00" stroke-width="1.4"/>'
             f'<rect class="blink" x="{cx - 6.5}" y="23.5" width="3" height="5" rx="1.5" fill="#222"/>'
             f'<rect class="blink" x="{cx + 3.5}" y="23.5" width="3" height="5" rx="1.5" fill="#222"/>'
-            f'<path d="M{cx - 6} 33.5q6 5.5 12 0" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round"/>')
+            f'<path d="M{cx - 6} 33.5q6 5.5 12 0" fill="none" stroke="#222" stroke-width="1.6" stroke-linecap="round"/>'
+            # vitória: quando o tabuleiro termina de abrir, o rosto põe os óculos escuros
+            f'<g class="win"><rect x="{cx - 10.5}" y="22.5" width="9.5" height="7" rx="2.2" fill="#222"/>'
+            f'<rect x="{cx + 1}" y="22.5" width="9.5" height="7" rx="2.2" fill="#222"/><path d="M{cx - 1} 25.2h2" stroke="#222" stroke-width="1.6"/></g>')
     css = f"""
     .cv{{animation:open {CYCLE}s linear infinite}}
     @keyframes open{{0%{{opacity:1}}0.8%{{opacity:0}}92%{{opacity:0}}93.5%{{opacity:1}}100%{{opacity:1}}}}
     .fl{{opacity:0;animation:flag {CYCLE}s linear infinite}}
     @keyframes flag{{0%{{opacity:0;transform:translateY(0)}}1%{{opacity:1}}60%{{opacity:1}}62%{{opacity:0}}100%{{opacity:0}}}}
+    .win{{opacity:0;animation:win {CYCLE}s linear infinite}}
+    @keyframes win{{0%,50%{{opacity:0}}52%,92%{{opacity:1}}93.5%,100%{{opacity:0}}}}
     .blink{{animation:blink 4.5s infinite;transform-box:fill-box;transform-origin:center}}
     @keyframes blink{{0%,92%,100%{{transform:scaleY(1)}}96%{{transform:scaleY(.1)}}}}
-    @media (prefers-reduced-motion:reduce){{.cv,.fl,.blink{{animation:none}}.cv{{opacity:0}}.fl{{opacity:1}}}}
+    @media (prefers-reduced-motion:reduce){{.cv,.fl,.blink,.win{{animation:none}}.win{{opacity:1}}.cv{{opacity:0}}.fl{{opacity:1}}}}
     """
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
             f'aria-label="Campo minado montado com as minhas contribuições do último ano">'
